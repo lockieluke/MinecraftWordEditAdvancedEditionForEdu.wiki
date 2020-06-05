@@ -9,8 +9,7 @@ Position Chooser is a tool that helps you to select the locations without enteri
 * Make sure you have already held the Position Chooser on your hand
 * Right-click to chooser the locations(When you have already selected the first position, right-clicking the Position Chooser again will select the second position, it cycles through first position and second position)
 
-##`set1`, `set2`, `clearpos`, `querypos`
-Positions Commands allow you to have greater control over the selection of positions.
+## `set1`, `set2`, `clearpos`, `querypos` Positions Commands allow you to have greater control over the selection of positions.
 ### How to set the first position and second position using commands
 * Enter the command `set1` to select the first position
 * Enter the command `set2` to select the second position
