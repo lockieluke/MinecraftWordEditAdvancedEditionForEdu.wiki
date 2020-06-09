@@ -48,4 +48,10 @@ Commands mentioned below are often for the newest version of Minecraft WordEdit 
 
 `move` Move the selected region(building) to your clipboard(Please select the region using the golden sword or set1/set2 commands)
 
+`delete` Delete the selected region(build)(Please select the region using the golden sword or set1/set2 commands)
+
+`duplicate` Copy the selected region and then paste the selected region to your current position
+
+`pastedirection + direction` Paste the copied region to the current position facing the direction specified(0=East, 1=South, 2=West, 3=North) **e.g. `pastedirection 0`**
+
 See other wiki pages if you don't know how to use these.
